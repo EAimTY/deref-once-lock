@@ -1,0 +1,12 @@
+[package]
+name = "deref-once-lock"
+version = "0.1.0"
+authors = ["EAimTY <ea.imty@gmail.com>"]
+edition = "2024"
+rust-version = "1.85"
+description = "A std::sync::OnceLock wrapper that dereferences to its initialized value."
+readme = "README.md"
+repository = "https://github.com/EAimTY/deref-once-lock"
+license = "MIT OR Apache-2.0"
+keywords = ["once-lock", "deref", "sync", "lazy", "once"]
+categories = ["concurrency", "rust-patterns"]
